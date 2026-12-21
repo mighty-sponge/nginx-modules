@@ -11,7 +11,7 @@ add the module package from this repository's releases.
 
 - Packaging recipes come from [nginx/pkg-oss](https://github.com/nginx/pkg-oss),
   the same tooling nginx.org uses for its own packages. The tag in
-  [`PKG_OSS_REF`](PKG_OSS_REF) (e.g. `1.30.7-1`) pins the nginx version, the
+  [`PKG_OSS_REF`](PKG_OSS_REF) (e.g. `1.30.9-1`) pins the nginx version, the
   module source versions and their SHA512 checksums.
 - [`MODULES`](MODULES) lists the modules to build, by their pkg-oss names
   (`rpm/SPECS/Makefile.module-<name>`).
@@ -35,8 +35,8 @@ version.
 Package names follow nginx.org conventions:
 
 ```
-nginx-module-geoip2-1.30.7+3.4-1.el9.ngx.x86_64.rpm
-nginx-module-geoip2_1.30.7+3.4-1~trixie_amd64.deb
+nginx-module-geoip2-1.30.9+3.4-1.el9.ngx.x86_64.rpm
+nginx-module-geoip2_1.30.9+3.4-1~trixie_amd64.deb
 ```
 
 `SHA256SUMS` is attached to every release.
@@ -47,7 +47,7 @@ To release a new nginx version:
 2. Push to `main` and wait for the build to pass.
 3. Tag the commit with exactly the same name and push the tag:
    ```sh
-   git tag 1.30.7-1 && git push origin 1.30.7-1
+   git tag 1.30.9-1 && git push origin 1.30.9-1
    ```
 
 The release job runs only for tags and refuses a tag that differs from
