@@ -44,7 +44,8 @@ nginx-module-geoip2_1.30.9+3.4-1~trixie_amd64.deb
 To release a new nginx version:
 
 1. Set `PKG_OSS_REF` to the new pkg-oss tag (see `git ls-remote --tags https://github.com/nginx/pkg-oss`).
-2. Push to `main` and wait for the build to pass.
+2. Push to `main`. Optionally run the `build` workflow manually on `main`
+   (`gh workflow run build --ref main`) to check the build before tagging.
 3. Tag the commit with exactly the same name and push the tag:
    ```sh
    git tag 1.30.9-1 && git push origin 1.30.9-1
